@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | DecoDream</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="admin-page">
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">DecoDream<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="favourites.html">Favourites</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="admin-main">
+
+        <div class="admin-heading">
+            <div>
+                <p class="admin-subtitle">WEBSITE MANAGEMENT</p>
+                <h1>Admin Dashboard</h1>
+                <p>Manage your DecoDream interior design collection.</p>
+            </div>
+        </div>
+
+        <!-- Statistics -->
+
+        <section class="admin-stats">
+
+            <div class="stat-card">
+                <h3>Total Designs</h3>
+                <p id="totalDesigns">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Registered Users</h3>
+                <p id="totalUsers">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Saved Favourites</h3>
+                <p id="totalFavourites">0</p>
+            </div>
+
+        </section>
+
+        <!-- Add Design -->
+
+        <section class="admin-panel">
+
+            <h2>Add New Design</h2>
+
+            <form id="designForm">
+
+                <input
+                    type="text"
+                    id="designTitle"
+                    placeholder="Design Title"
+                    required
+                >
+
+                <select id="designCategory" required>
+                    <option value="">Select Category</option>
+                    <option value="Living Room">Living Room</option>
+                    <option value="Bedroom">Bedroom</option>
+                    <option value="Kitchen">Kitchen</option>
+                    <option value="Study Table">Study Table</option>
+                </select>
+
+                <input
+                    type="text"
+                    id="designDescription"
+                    placeholder="Design Description"
+                    required
+                >
+
+                <input
+                    type="url"
+                    id="designImage"
+                    placeholder="Image URL (https://...)"
+                    required
+                >
+
+                <button type="submit" class="admin-submit">
+                    Add Design
+                </button>
+
+            </form>
+
+            <p id="adminMessage"></p>
+
+        </section>
+
+        <!-- Manage Designs -->
+
+        <section class="admin-panel">
+
+            <h2>Manage Designs</h2>
+
+            <div id="adminDesignList" class="admin-design-list"></div>
+
+        </section>
+
+        <!-- Registered Users -->
+
+        <section class="admin-panel">
+
+            <h2>Registered Users</h2>
+
+            <div id="adminUserList"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>DecoDream.</h2>
+        <p>Admin Management Dashboard</p>
+        <p>© 2026 DecoDream</p>
+    </footer>
+
+    <script src="js/admin.js"></script>
+
+</body>
+</html>
